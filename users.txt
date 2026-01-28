@@ -1,0 +1,51 @@
+10
+S
+20210001
+Zhang San
+student123
+0
+S
+20210002
+Li Si
+student456
+0
+S
+20210003
+Wang Wu
+student789
+0
+S
+20210004
+Zhao Liu
+student000
+0
+S
+20210005
+Qian Qi
+student111
+0
+T
+20220001
+Teacher Chen
+teacher123
+0
+T
+20220002
+Professor Liu
+teacher456
+0
+T
+20220003
+Professor Yang
+teacher789
+0
+S
+20252166
+ZhangXu
+zxzxzx
+1
+S
+11
+zx
+1111
+0

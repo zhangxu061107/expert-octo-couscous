@@ -1,0 +1,78 @@
+11
+9787111128069
+C++ Primer
+Stanley B. Lippman
+People Post Telecom Press
+2013
+1
+0
+9787302177272
+Data Structure
+Yan Weimin
+Tsinghua University Press
+2007
+1
+0
+9787121180181
+Introduction to Algorithms
+Thomas H. Cormen
+China Machine Press
+2012
+0
+1
+9787115353528
+Computer Systems: A Programmer's Perspective
+Randal E. Bryant
+China Machine Press
+2016
+1
+0
+9787115390592
+Operating System Concepts
+Abraham Silberschatz
+China Machine Press
+2018
+1
+0
+9787115275790
+Computer Networking: A Top-Down Approach
+James F. Kurose
+China Machine Press
+2018
+1
+0
+9787302510112
+Database System Concepts
+Wang Shan
+Higher Education Press
+2014
+0
+0
+9787302162067
+Software Engineering
+Zhang Haifan
+Tsinghua University Press
+2010
+1
+0
+9787563526034
+Artificial Intelligence: A Modern Approach
+Stuart Russell
+Tsinghua University Press
+2013
+0
+1
+9787302404875
+Machine Learning
+Zhou Zhihua
+Tsinghua University Press
+2016
+1
+1
+1111
+1
+1
+1
+1
+1
+1
